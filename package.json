@@ -1,0 +1,38 @@
+{
+  "name": "roundtable-desktop",
+  "productName": "圆桌",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "typecheck": "vue-tsc -p tsconfig.json --noEmit",
+    "build": "npm run typecheck && vite build",
+    "start": "electron .",
+    "portable": "npm run build && node scripts/portable.mjs",
+    "source": "node scripts/source.mjs",
+    "audit:local": "node scripts/audit.mjs"
+  },
+  "dependencies": {
+    "@xyflow/vue": "2.1.0",
+    "katex": "^0.19.1",
+    "lucide-vue-next": "1.0.0",
+    "markdown-it": "^14.1.0",
+    "sortablejs": "^1.15.7",
+    "vue": "~3.5.0",
+    "vuedraggable": "^4.1.0"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/markdown-it": "^14.1.2",
+    "@types/node": "^24.0.0",
+    "@types/sortablejs": "^1.15.9",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "electron": "43.10.1",
+    "resedit": "^3.1.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.8",
+    "vue-tsc": "^3.0.0"
+  }
+}

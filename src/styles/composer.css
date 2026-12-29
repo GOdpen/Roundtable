@@ -1,0 +1,102 @@
+.workspace-page .composer-wrap{padding:9px clamp(12px,3cqw,28px) 17px}
+.workspace-page .composer{padding:9px 11px 10px;border-radius:18px;background:var(--white);border-color:color-mix(in srgb,var(--line),var(--muted) 21%);box-shadow:0 2px 9px #14183b08}
+.workspace-page .composer:focus-within{border-color:color-mix(in srgb,var(--accent) 52%,var(--white));box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 6%,transparent)}
+.composer textarea[data-composer]{
+ display:block;width:100%;min-width:0;height:auto;field-sizing:content;resize:none;
+ min-height:clamp(42px,7vh,58px);max-height:clamp(90px,23vh,280px);
+ overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;
+ outline:none;border:none;background:transparent;font-size:var(--chat-size);line-height:1.58;
+ white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4;padding:5px 6px 9px
+}
+.composer .draft-preview{min-width:0;max-width:100%;overflow-x:hidden}
+.composer .quote-preview>.grow{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.composer .input-context{max-height:min(192px,26vh);margin:0 3px;overflow-x:hidden}
+.composer .input-context:empty{display:none}
+.composer .quote-preview,.composer .path-choice,.composer .conflict-bar{padding:5px 8px;gap:6px;line-height:1.6;background:var(--light);font-size:12px;overflow-wrap:anywhere;margin-bottom:4px}
+.composer .path-choice .link,.composer .quote-preview>:not(.grow){flex:none}
+.composer-status{display:block;font-size:12px;color:var(--text);padding:4px 2px 6px;overflow-wrap:anywhere}
+.composer .conflict-bar{flex-wrap:wrap;border-radius:10px}
+.composer .conflict-bar button{white-space:normal;padding:5px 8px;background:var(--white);max-width:100%;border-radius:7px;font-size:12px;box-shadow:0 1px 3px #24233a0b}
+.composer .conflict-bar button:hover{background:var(--tint)}
+.composer-actions{gap:5px;min-height:34px}
+.composer-actions .compose-plus{border-radius:50%;height:31px;width:31px;background:var(--light);color:var(--text);flex:none}
+.composer-actions .compose-plus svg{width:18px;height:18px}
+.composer-actions button[aria-expanded=true],.composer-actions .compose-plus:hover{color:var(--accent);background:var(--tint)}
+.composer-actions .context-action,.composer-actions .audience,.composer-actions .stop-chat{border-radius:9px;color:var(--text);min-width:0;gap:4px;font-size:12px;line-height:1.55;white-space:nowrap}
+.composer-actions .context-action,.composer-actions .stop-chat{padding:6px 8px}
+.composer-actions .context-action svg,.composer-actions .audience svg{width:13px;height:13px}
+.composer-actions .context-action:hover,.composer-actions .audience:hover,.composer-actions .context-action.changed{background:var(--light)}
+.composer-actions .kind-picker,.composer-actions .stop-chat,.composer-actions .context-action:has(.secondary):not(.choose-model){flex:none}
+.composer-actions .audience{max-width:43%;gap:1px;overflow:hidden}
+.composer-actions .audience>button:first-child{padding:6px 8px;gap:5px;min-width:0;line-height:inherit}
+.composer-actions .audience.chosen>button:first-child{padding-right:1px}
+.composer-actions .audience.chosen,.composer-actions .audience.needs{color:var(--accent);background:var(--tint)}
+.composer-actions .audience+.choose-model{color:var(--muted);max-width:42%;flex-shrink:2}
+.composer-actions .choose-model:hover,.composer-actions .choose-model.changed{color:var(--accent)}
+.composer-actions .choose-model .short-model{display:none}
+.composer-actions .audience .tiny{flex:none;height:25px;width:25px;color:var(--accent)}
+.composer-actions .stop-chat{font-size:12px;gap:6px;background:var(--light);color:var(--text)}
+.composer-actions .stop-chat .stop-tight{display:none}
+.composer-actions .stop-chat:hover{color:var(--danger)}
+.composer-actions .stop-chat svg{width:11px;height:11px}
+.composer-actions .send-hint{padding-right:7px;flex:none;font-size:11px;color:var(--muted)}
+.composer-actions .send-circle{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;flex:none;background:var(--accent);color:white}
+.composer-actions .send-circle:enabled:hover{background:var(--accent-hover)}
+.composer-actions .send-circle:disabled{background:var(--soft);color:var(--muted);opacity:1}
+.composer .compose-menu,.composer .suggestions{left:5px;bottom:48px;min-width:min(216px,96%);max-width:calc(100% - 10px);max-height:min(365px,49vh)}
+.composer .suggestions{bottom:calc(100% - 1px);max-height:min(240px,27vh);width:max-content}
+.composer .suggestions>button{min-width:0;max-width:100%}
+.composer .audience-menu{width:350px;padding:9px}
+.compose-menu .chips{flex-wrap:wrap;gap:6px;padding:5px}
+.compose-menu .chips button{max-width:100%;display:flex;align-items:center;padding:5px 8px;border-radius:9px;font-size:13px}
+.compose-menu .menu-head{font-size:13px;padding:6px 5px 10px}
+.compose-menu .menu-head .link{font-size:12px}
+.compose-menu .menu-hint{display:block;padding:4px 9px 6px;font-size:11px;line-height:1.6}
+.compose-menu .mode-options{margin-top:6px;padding:9px 4px 3px}
+.compose-menu .mode-options .chips{padding:2px 0}
+.compose-menu .role-extras{padding:9px;gap:9px;max-width:100%;min-width:0}
+.compose-menu .role-extras input{width:100%}
+.compose-menu .role-extras .link{display:block;max-width:95px;font-size:12px}
+.emoji-picks{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}
+.emoji-picks button{padding:6px;font-size:20px;text-align:center;border-radius:8px}
+.emoji-picks button:hover{background:var(--light)}
+.temporary-custom summary,.temporary-overview summary{cursor:pointer;font-weight:600;font-size:13px;color:var(--text)}
+.temporary-custom summary{padding:8px 0}
+.temporary-custom .temporary-row{margin-top:6px;padding-bottom:6px}
+.temporary-overview .plan-line{margin-top:8px}
+@container (max-width:700px){
+ .composer-actions .send-hint{display:none}
+ .composer-actions .audience+.choose-model{max-width:35%}
+ .composer-actions:has(.stop-chat) .secondary{display:none}
+ .composer-actions:has(.stop-chat) .choose-model{flex:none}
+ .composer-actions:has(.stop-chat) .choose-model .trim{display:none}
+ .composer-actions:has(.stop-chat) .choose-model .short-model{display:block}
+}
+@container (max-width:490px){
+ .workspace-page .composer-wrap{padding:7px 10px 12px}
+ .workspace-page .composer{padding-inline:8px}
+ .composer-actions{gap:2px}
+ .composer-actions .context-action,.composer-actions .stop-chat,.composer-actions .audience>button:first-child{padding-inline:5px}
+ .composer-actions .secondary{display:none}
+ .composer-actions .choose-model .trim{display:none}
+ .composer-actions .choose-model .short-model{display:block;width:15px;height:15px}
+ .composer-actions .choose-model{flex:none}
+ .composer-actions .stop-chat .stop-wide{display:none}
+ .composer-actions .stop-chat .stop-tight{display:block}
+ .composer .path-choice{flex-wrap:wrap}
+ .composer .quote-preview .small{max-width:35%;overflow:hidden}
+ .composer .compose-menu button small{white-space:normal}
+ .composer-actions .audience{max-width:none;flex:0 1 auto}
+ .composer-actions .audience.chosen:not(:has(.tiny)){max-width:40%}
+ .composer-actions:has(.stop-chat) .audience .tiny{display:none}
+}
+@container (max-width:389px){
+ .composer-actions:has(.kind-picker) .stop-chat svg{display:none}
+ .composer-actions:has(.stop-chat) .kind-picker svg{display:none}
+ .composer-actions .kind-picker{max-width:58px;overflow:hidden}
+ .composer-actions .send-circle{width:30px;height:30px}
+}
+@media (max-height:710px){
+ .workspace-page .composer-wrap{padding-bottom:10px}
+ .composer .input-context{max-height:20vh}
+}
